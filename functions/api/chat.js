@@ -9,7 +9,7 @@ import { searchKB, kbContext } from "./kb.js";
 const DEFAULT_MODEL = "gemini-3.8-flash";
 const MAX_CHARS = 1500;
 const MAX_TURNS = 12;
-const ALLOWED_HOSTS = ["ketoanthue.wifinance.com.vn", "localhost", "127.0.0.1"];
+const ALLOWED_HOSTS = ["ketoanthue.wifinance.com.vn", "wifinance.com.vn", "localhost", "127.0.0.1"];
 
 const FALLBACK_TEXT =
   "Xin lỗi bạn, hệ thống đang bận nên mình chưa trả lời được. Bạn thử hỏi lại sau ít phút, hoặc nhắn chị Huyền 0948 387 418 để được hỗ trợ.";
