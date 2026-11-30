@@ -2,7 +2,7 @@
 import { onRequestPost } from "../functions/api/chat.js";
 import { handleDigest, handleRules } from "./digest.js";
 
-const ALLOWED_ORIGINS = ["https://ketoanthue.wifinance.com.vn", "https://hieu-thue-dung-2-buoi.pages.dev", "http://localhost:8788", "http://127.0.0.1:8788"];
+const ALLOWED_ORIGINS = ["https://ketoanthue.wifinance.com.vn", "https://wifinance.com.vn", "https://hieu-thue-dung-2-buoi.pages.dev", "http://localhost:8788", "http://127.0.0.1:8788"];
 
 function corsHeaders(origin) {
   const ok = ALLOWED_ORIGINS.includes(origin) || /^https:\/\/[\w-]+\.hieu-thue-dung-2-buoi\.pages\.dev$/.test(origin);
