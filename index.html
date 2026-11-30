@@ -19,13 +19,14 @@
   --gold: #C89B3C;
   --champagne: #E6C98A;
   --white: #FFFFFF;
-  --mist: #EEF4FA;
+  --mist: #E9DFCC; /* nền xen kẽ, đồng bộ Kích Hoạt Dòng Tiền 30/11 */
+  --ivory: #F0EADE;
   --cta: #C89B3C;
   --night: #071D40;
-  /* Nền xanh logo, đồng bộ wifinance.com.vn */
-  --bg-blue-1: #0C5BC6;
-  --bg-blue-2: #0449AC;
-  --bg-blue-foot: #03398F;
+  /* Nền xanh, đồng bộ Kích Hoạt Dòng Tiền (30/11) */
+  --bg-blue-1: #08428F;
+  --bg-blue-2: #04347A;
+  --bg-blue-foot: #022966;
   --on-blue: rgba(255,255,255,.9);
   --on-blue-gold: #F0D9A0;
   --radius: 22px;
@@ -35,7 +36,7 @@
 html{ scroll-behavior: smooth; }
 body{
   margin: 0;
-  background: var(--white);
+  background: var(--ivory);
   color: var(--coban);
   font: 400 16px/1.7 "Montserrat", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -254,7 +255,7 @@ section{ position: relative; padding: 96px 0; }
 .note svg{ flex: none; margin-top: 3px; color: var(--gold); }
 
 /* ====== Gift workbook ====== */
-.gift-sec{ background: linear-gradient(180deg, #fff, var(--mist)); }
+.gift-sec{ background: linear-gradient(180deg, var(--ivory), var(--mist)); }
 .gift{ display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: center; max-width: 1040px; }
 .gift-text{ min-width: 0; }
 .gift-text h2{ font-size: clamp(26px, 3.4vw, 38px); margin: 12px 0 14px; text-wrap: balance; }
@@ -306,7 +307,7 @@ section{ position: relative; padding: 96px 0; }
 .pains{ display: grid; gap: 22px; max-width: 1000px; margin: 0 auto; }
 .pair{ display: grid; grid-template-columns: 1fr 64px 1fr; align-items: stretch; }
 .pair .pain, .pair .sol{ padding: 28px 28px 26px; }
-.pair .pain{ --card-bg: #F6F8FB; }
+.pair .pain{ --card-bg: #FBF7F0; }
 .pair .k{ font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
 .pair .pain .k{ color: var(--coban-2); }
 .pair .sol .k{ color: var(--gold); }
@@ -767,7 +768,7 @@ footer .fcontact a{ color: var(--on-blue-gold); }
   </div>
 
   <svg class="wave-divider" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 70 C 260 20, 520 110, 820 62 S 1260 30, 1440 58 L1440 120 L0 120Z" fill="#EEF4FA"/>
+    <path d="M0 70 C 260 20, 520 110, 820 62 S 1260 30, 1440 58 L1440 120 L0 120Z" fill="#E9DFCC"/>
     <path d="M0 64 C 260 14, 520 104, 820 56 S 1260 24, 1440 52" fill="none" stroke="#C89B3C" stroke-width="2.2" opacity=".85"/>
     <path d="M0 52 C 280 8, 540 92, 840 46 S 1270 12, 1440 40" fill="none" stroke="#1E4FA3" stroke-width="1.6" opacity=".7"/>
   </svg>
